@@ -4,4 +4,3 @@ Temperatura en Fahrenheit
 Velocidad del viento
 Pronostico meteorologico
 Humedad relativa
-Dato meteorologico incorrecto
