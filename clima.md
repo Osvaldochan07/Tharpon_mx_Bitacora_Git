@@ -2,3 +2,4 @@
 Temperatura
 Velocidad del viento
 Pronostico meteorologico
+Humedad relativa
