@@ -1,5 +1,5 @@
 # Modulo de clima
-Temperatura
+Temperatura en Celsius
 Velocidad del viento
 Pronostico meteorologico
 Humedad relativa
