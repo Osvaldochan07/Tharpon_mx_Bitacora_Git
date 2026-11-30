@@ -11,6 +11,7 @@ Tharpon MX es una aplicación desarrollada en Flutter y Dart, orientada a pescad
 - Sheccid del Carmen Lizama Barrera
 - Laura Michel Buenfil Tolosa
 - Jennifer Canul Centeno
+- Moisés Fernando Hernández Lucas
 
 ## Módulos de la aplicación
 
