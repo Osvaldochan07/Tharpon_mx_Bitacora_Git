@@ -46,3 +46,12 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Archivos comprimidos
+*.zip
+
+# Configuraciones privadas y temporales
+.env
+temporales/
+*.tmp
+!ejemplo.tmp
