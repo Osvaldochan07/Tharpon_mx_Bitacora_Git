@@ -5,3 +5,4 @@ Velocidad del viento
 Pronostico meteorologico
 Humedad relativa
 Presion atmosferica
+Indice UV
